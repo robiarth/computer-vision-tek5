@@ -1,0 +1,6 @@
+path: C:\Users\artpr\Desktop\computer vision\dataset
+train: images/train
+val: images/val
+nc: 1
+names:
+- sudoku_grid

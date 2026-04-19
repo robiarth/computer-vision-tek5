@@ -1,0 +1,29 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Modèles de base (téléchargés automatiquement par ultralytics)
+yolov8n.pt
+
+# Résultats d'entraînement YOLO (gros fichiers binaires)
+runs/
+
+# Images du dataset (régénérées par step2a)
+dataset/images/
+
+# Images générées à l'exécution
+sudoku_grid.png
+grid_extracted.png
+sudoku_grid.txt
+sudoku_solution.txt
+
+# Dossiers de sorties et de test
+outputs/
+test/
+
+# Fichiers système
+.DS_Store
+Thumbs.db

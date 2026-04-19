@@ -1,0 +1,11 @@
+.venv/
+dataset/
+test/
+__pycache__/
+*.pyc
+*.pyo
+*.png
+*.jpg
+*.txt
+step*.py
+yolov8n.pt
